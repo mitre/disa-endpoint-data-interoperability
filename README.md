@@ -1,4 +1,4 @@
-# Endpoint Security Minimum Data Standards Technical Implementation Guide
+# Endpoint Security Minimum Data Standards Technical Guide
 
 ## Overview
 
