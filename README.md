@@ -1,10 +1,10 @@
-# Endpoint Security Minimum Data Standards Technical Guide
+# Endpoint Security Minimum Data Standards Technical Implementation Guide
 
 ## Overview
 
 In support of the Department of Defense (DoD) Chief Information Officer (CIO) and United States Cyber Command, DISA Program Executive Office (PEO) Cyber has developed the Endpoint Security Minimum Data Standards Technical Guide and associated artifacts. The resources extend guidance provided in Tab B to the DoD Chief Information Security Officer memorandum, “Endpoint Security Minimum Data Standards and Endpoint Security Criteria,” released on 9 July 2023. The primary objective of these resources is to ensure that critical endpoint, device, and compliance data can be consistently represented, cross-referenced, and exchanged, enabling robust asset management and compliance tracking within complex enterprise environments. Version 1.1 expands the original technical guidance to address Comply-to-Connect (C2C) and Operational Technology (OT)/Control Systems (CS), supported by XML encoding examples and companion artifacts.
 
-**Endpoint Security Minimum Data Standards Technical Guide (v1.1)** includes the following resources:
+**Endpoint Security Minimum Data Standards Technical Implementation Guide (v1.1)** includes the following resources:
 
 - **Master Device Endpoint Record (MDER) Metadata Name Assignment and Formatting worksheet:** Catalogs over 700 unique data elements across seven primary categories—including network, hardware, software, operational context, user data, security products, and vulnerability/compliance information. The worksheet specifies the data labels and their intended mappings to the Tab B described data requirements.
 
@@ -22,7 +22,7 @@ The XML examples are designed to demonstrate how diverse cybersecurity data type
 
 ## Companion Artifacts
 
-The following artifacts complement the Endpoint Security Minimum Data Standards Technical Guide v1.1 and provide additional guidance for implementation, integration, and cybersecurity situational awareness.
+The following artifacts complement the Technical Guide and provide additional guidance for implementation, integration, and cybersecurity situational awareness.
 
 ### Comply-to-Connect (C2C)
 
@@ -34,7 +34,7 @@ The following artifacts complement the Endpoint Security Minimum Data Standards 
 
 - **OT/CS Situational Awareness Binning Matrix:** Provides a framework for categorizing sensor types, data feeds, analytics, repositories, and visualization capabilities in support of OT/CS cybersecurity situational awareness.
 
-## Endpoint Security Minimum Data Standards Technical Guide Version History
+## Version History
 
 ### Version 1.1
 
